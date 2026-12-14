@@ -134,7 +134,7 @@ flowchart LR
 
 [Repository](https://github.com/muxbyte93/vkr-secrets-stands)
 
-Practical thesis research: experimental stands comparing SOPS, Sealed Secrets, External Secrets, Vault and cloud Lockbox.
+Master’s thesis research: Vault, Sealed Secrets, SOPS and ESO + Lockbox; local/cloud pilots and reproducible measurements.
 
 ~~~mermaid
 flowchart LR
@@ -184,18 +184,22 @@ flowchart LR
 
 | Project | Last reviewed status |
 | --- | --- |
-| GophKeeper | Client and server builds and selected server tests passed. Educational security implementation; not a production password vault. |
+| GophKeeper | Client/server builds and selected client/server tests passed locally after correcting a test fixture. Educational implementation, not a production password vault. |
 | TinyURL | Application build and selected tests passed; the old standalone static analyzer is incompatible with the reviewed Go version. |
 | Gophermart | Local Go build passed; external course checks were not run. |
-| TimeTracker | Build passed; the existing registration controller test failed and remains a known issue. |
+| TimeTracker | Build and both controller tests passed locally after supplying the missing test callback. |
 | Price Analyzer | Application entrypoint builds; the empty root main package prevents a full go build ./... run. |
-| Momo Store | Go backend build and in-memory API tests passed. No live deployment was run. |
-| Database Operations | Migration scripts reviewed; database migration execution was not retested. |
-| Kittygram | Source and workflows reviewed; full build and deployment not retested. |
-| Sausage Store / Helm | helm lint and helm template passed. Deployment requires separately provisioned credentials; no live cluster is needed to review the code. |
-| Kubernetes Secret Management | Repository contains experimental manifests, recorded evidence, timing measurements and explicit references to the graduation thesis (VKR). Experiments were not rerun. |
-| Marvel frontend | Four automated demo tests and production build passed. Offline demo; live API and browser E2E were not retested. |
-| Portfolio | Go server build passed. The older backend version is not a running demo; the current static portfolio is separate. |
+| Momo Store | Go backend build and in-memory API test passed locally. Legacy Vue/Webpack frontend build failed on modern Node/OpenSSL; CI covers backend only. |
+| Database Operations | Four migration files reviewed; dedicated CI exercises the SQL on a disposable PostgreSQL 16 service. Local VM did not run PostgreSQL. |
+| Kittygram | Python source syntax, frontend tests and production frontend build passed locally; full backend runtime and deployment not retested. |
+| Sausage Store / Helm | Helm lint/template, Go report build and selected health test passed locally. Java/Angular and live deployment not covered. |
+| Kubernetes Secret Management | Recorded thesis results and charts reproduced offline. Historical live experiments were not rerun. |
+| Marvel frontend | Four automated demo tests, production build and four real browser UI states verified locally. Live API not tested. |
+| Portfolio | Go server and Webpack client builds passed locally. The older backend version is not a running demo; current static portfolio is separate. |
+
+## Automated checks
+
+The new Portfolio CI workflows run on GitHub-hosted runners and check the reviewed scope above. Links to current runs are in each repository’s README. Local checks and GitHub Actions status are distinct; successful local tests do not guarantee a green hosted run.
 
 ## Notes on running projects
 

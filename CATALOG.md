@@ -34,7 +34,7 @@ All 48 public repositories, grouped by primary purpose. Selected projects are ma
 
 | Repository | Description | Portfolio |
 | --- | --- | --- |
-| [vkr-secrets-stands](https://github.com/muxbyte93/vkr-secrets-stands) | Practical thesis research on Kubernetes secret management, with experimental stands and recorded measurements. | Selected |
+| [vkr-secrets-stands](https://github.com/muxbyte93/vkr-secrets-stands) | ITMO University master’s thesis research (2026): four approaches, local/cloud pilots and reproducible recorded measurements. | Selected |
 
 ## Frontend / Fullstack (19)
 

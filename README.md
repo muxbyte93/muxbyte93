@@ -2,9 +2,11 @@
 
 # muxbyte93
 
-**Go · Backend development · DevOps**
+**Go · Backend engineering · DevOps · DevSecOps**
 
-Building backend services, working with data, and exploring reproducible delivery and infrastructure automation.
+Building backend services, data-processing systems and reproducible delivery workflows, with an engineering focus on infrastructure automation and security.
+
+**ITMO University — Master’s thesis research, 2026**
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -16,11 +18,22 @@ Building backend services, working with data, and exploring reproducible deliver
 
 [Live portfolio](https://muxbyte93.github.io/muxbyte93/) · [Complete public catalogue](CATALOG.md) · [Architecture and checks](PROJECTS.md)
 
+## Start here
+
+| Project | Engineering focus |
+| --- | --- |
+| [Kubernetes Secrets Management](https://github.com/muxbyte93/vkr-secrets-stands) | Master’s thesis: experimental DevSecOps research |
+| [GophKeeper server](https://github.com/muxbyte93/gophkeeper-server) | Go, authentication, synchronization and storage |
+| [TinyURL](https://github.com/muxbyte93/tinyurl) | REST and gRPC, middleware and worker logic |
+| [Gophermart](https://github.com/muxbyte93/gophermart) | Order ingestion and loyalty accounting |
+| [Price Analyzer](https://github.com/muxbyte93/priceanalyzer) | Data import/export and REST API |
+| [Momo Store](https://github.com/muxbyte93/cloud-services-engineer-docker-project-sem2-main) | Containerized delivery and Go backend |
+
 ## Selected projects
 
 12 projects across backend, DevOps, DevSecOps and frontend. Client/server pairs are grouped together.
 
-**Thesis research:** [Kubernetes Secret Management](https://github.com/muxbyte93/vkr-secrets-stands) — practical experimental work comparing five secret-management approaches.
+**Featured research:** [Kubernetes Secrets Management](https://github.com/muxbyte93/vkr-secrets-stands) — ITMO University master’s thesis (2026), comparing four approaches; 20 successful measured Lockbox update runs across local and cloud pilots. [Results and graphs](https://github.com/muxbyte93/vkr-secrets-stands/blob/main/docs/results.md).
 
 ### Go / Backend
 
@@ -45,7 +58,7 @@ Building backend services, working with data, and exploring reproducible deliver
 
 | Project | Focus | Stack |
 | --- | --- | --- |
-| [Kubernetes Secret Management](https://github.com/muxbyte93/vkr-secrets-stands) | Practical thesis research: experimental stands comparing SOPS, Sealed Secrets, External Secrets, Vault and cloud Lockbox. | Kubernetes · Helm · SOPS · Vault |
+| [Kubernetes Secret Management](https://github.com/muxbyte93/vkr-secrets-stands) | Master’s thesis research: Vault, Sealed Secrets, SOPS and ESO + Lockbox; local/cloud pilots and reproducible measurements. | Kubernetes · Helm · SOPS · Vault |
 
 ### Frontend / Fullstack
 
@@ -53,6 +66,12 @@ Building backend services, working with data, and exploring reproducible deliver
 | --- | --- | --- |
 | [Marvel frontend](https://github.com/muxbyte93/petr_marvel_front) | React demo with local character and comic data, search, pagination and detail pages. | React · JSON · Sass · Router |
 | Portfolio — [Client](https://github.com/muxbyte93/portfolio_client) / [Server](https://github.com/muxbyte93/portfolio_server) | Personal portfolio frontend and Go server, with MongoDB and reverse-proxy configuration. | React · Go · MongoDB · Docker · Nginx |
+
+## Demonstrations and verification
+
+[Marvel offline demo — actual screenshots and GIF](https://github.com/muxbyte93/petr_marvel_front#demonstration) · [Thesis measurements](https://github.com/muxbyte93/vkr-secrets-stands/blob/main/docs/results.md)
+
+Each of the 14 repositories represented by the 12 selected projects has a dedicated Portfolio CI workflow with its actual status badge. Checks are scoped to the reviewed build, test or research commands; no production deployment is part of Portfolio CI. [Verification scope](PROJECTS.md).
 
 ## Engineering interests
 
